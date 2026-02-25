@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dakar 2026 – La Flamme de la Jeunesse Africaine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Bebas+Neue&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --vert: #009e60;
+            --jaune: #fede00;
+            --rouge: #e31e24;
+            --bleu: #0067a5;
+            --noir: #111;
+            --gris: #f8f9fa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--gris) 0%, #e8f0f5 100%);
+            color: var(--noir);
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(45deg, var(--vert), var(--bleu));
+            color: white;
+            text-align: center;
+            padding: 140px 20px 100px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: "DAKAR 2026";
+            position: absolute;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 30vw;
+            opacity: 0.08;
+            top: -15%;
+            left: -10%;
+            color: white;
+            pointer-events: none;
+        }
+
+        h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 6.5rem;
+            letter-spacing: 6px;
+            text-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .subtitle {
+            font-size: 2rem;
+            margin: 25px 0;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.8);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            backdrop-filter: blur(12px);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            padding: 18px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 30px;
+            font-weight: 600;
+            font-size: 1.2rem;
+            transition: 0.4s;
+        }
+
+        nav a:hover {
+            color: var(--jaune);
+            transform: scale(1.1);
+        }
+
+        section {
+            padding: 120px 6%;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 5rem;
+            text-align: center;
+            margin-bottom: 60px;
+            color: var(--vert);
+            position: relative;
+        }
+
+        h2::after {
+            content: "";
+            width: 140px;
+            height: 10px;
+            background: var(--jaune);
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .discours {
+            font-size: 1.25rem;
+            max-width: 1100px;
+            margin: 0 auto 60px;
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.1);
+            border-left: 8px solid var(--jaune);
+        }
+
+        .discours p {
+            margin-bottom: 1.8em;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, var(--vert), var(--bleu));
+            color: white;
+            padding: 100px 60px;
+            border-radius: 30px;
+            text-align: center;
+            margin: 100px auto;
+            max-width: 1100px;
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+        }
+
+        .highlight h2 {
+            color: white;
+        }
+
+        .highlight h2::after {
+            background: var(--jaune);
+        }
+
+        .highlight .discours {
+            background: rgba(255, 255, 255, 0.15);
+            border: none;
+            box-shadow: none;
+            border-left: 8px solid var(--jaune);
+        }
+
+        .flag {
+            font-size: 4rem;
+            margin: 30px 0;
+        }
+
+        strong {
+            color: var(--jaune);
+        }
+
+        footer {
+            background: var(--noir);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 4.5rem;
+            }
+
+            .subtitle {
+                font-size: 1.6rem;
+            }
+
+            h2 {
+                font-size: 4rem;
+            }
+
+            .discours {
+                padding: 35px;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#histoire">Pourquoi Dakar 2026 change tout</a></li>
+            <li><a href="#sport-scolaire">Le sport scolaire, racine de tout</a></li>
+            <li><a href="#role">Le rôle clé dans Dakar 2026</a></li>
+        </ul>
+    </nav>
+
+    <header id="accueil">
+        <h1>DAKAR 2026</h1>
+        <p class="subtitle">Les premiers Jeux Olympiques de la Jeunesse en Afrique<br>Une flamme qui allume l'avenir du
+            continent entier</p>
+        <div class="flag">🇸🇳 31 octobre – 13 novembre 2026</div>
+    </header>
+
+    <section id="histoire">
+        <h2>Pourquoi Dakar 2026 change TOUT</h2>
+        <div class="discours">
+            <p>Mesdames et Messieurs, chers jeunes, chers enseignants, chers amis du sport…</p>
+            <p>Aujourd’hui, le 25 février 2026, nous sommes à <strong>exactement 248 jours</strong> du moment le plus
+                historique de l’histoire sportive de notre continent. Imaginez : pour la toute première fois depuis plus
+                d’un siècle d’Olympisme moderne, une flamme olympique va s’allumer ici, sur le sol africain. Pas à
+                Paris, pas à Tokyo… mais à <strong>Dakar</strong>, du 31 octobre au 13 novembre 2026.</p>
+            <p>Ces Jeux Olympiques de la Jeunesse ne sont pas une simple compétition. C’est un <strong>acte
+                    fondateur</strong>. L’Afrique dit au monde : « Nous sommes là. Nous sommes prêts. Nous sommes
+                l’avenir. » Sous le slogan « L’Afrique accueille, Dakar célèbre », ces Jeux réuniront près de 2 700
+                jeunes athlètes de 15 à 18 ans, venus de plus de 200 pays. 25 sports, des innovations, de la culture, de
+                l’éducation… mais surtout un message : la jeunesse africaine peut – et doit – rêver grand.</p>
+            <p>Pourquoi le Sénégal ? Parce que notre pays incarne l’espoir, la stabilité, la <strong>teranga</strong>,
+                et surtout la volonté farouche de transformer le sport en levier de développement pour toute l’Afrique.
+                Ces Jeux vont laisser un héritage concret : infrastructures modernes, emplois, tourisme, visibilité
+                mondiale… Mais surtout, ils vont allumer une étincelle dans le cœur de millions de jeunes qui se diront
+                : « Moi aussi, je peux briller sur la scène mondiale. »</p>
+            <p>Et pour que cette flamme ne s’éteigne jamais, il faut un socle solide. Ce socle, c’est l’école. C’est le
+                <strong>sport scolaire</strong>.
+            </p>
+        </div>
+    </section>
+
+    <section id="sport-scolaire" style="background:#f0f9f5;">
+        <h2>Le Sport Scolaire : Racine de tout champion</h2>
+        <div class="discours">
+            <p>Laissez-moi vous emmener dans une petite école de quartier… à Pikine, à Thiès, à Ziguinchor, à Kaolack…
+                Un matin ordinaire, sur un terrain en latérite un peu cabossé, des élèves courent, sautent, dribblent,
+                rient, pleurent parfois de joie ou de frustration. Un professeur d’EPS, souvent avec très peu de moyens,
+                crie des encouragements. Une fille de 14 ans explose sur 100 mètres. Un garçon fait un dribble qui
+                laisse tout le monde bouche bée.</p>
+            <p>C’est là, dans ces moments simples et magiques, que naissent les champions de demain. Le sport scolaire
+                n’est pas un luxe. C’est une <strong>nécessité vitale</strong> pour notre pays et pour l’Afrique.</p>
+            <p>Sans lui : pas de détection précoce des talents – les pépites restent cachées sur les bancs. Pas
+                d’éducation aux vraies valeurs olympiques : respect, dépassement de soi, esprit d’équipe, fair-play,
+                égalité filles-garçons. Moins de santé – l’obésité et la sédentarité grimpent chez nos jeunes. Moins de
+                réussite scolaire – les études le prouvent : ceux qui bougent régulièrement décrochent moins et
+                performent mieux.</p>
+            <p>Le lancement officiel du sport scolaire pour Dakar 2026, sous le thème « Le sport scolaire, vivier de
+                talents pour les JOJ 2026 », n’est pas une cérémonie de plus. C’est un <strong>appel solennel</strong> :
+                chaque école, chaque collège, chaque lycée doit devenir une usine à rêves olympiques. Chaque cross,
+                chaque inter-classes, chaque championnat zonal… est une marche vers Dakar 2026.</p>
+        </div>
+    </section>
+
+    <section id="role" class="highlight">
+        <h2>Quel doit être le rôle et l’impact du sport scolaire dans Dakar 2026 ?</h2>
+        <div class="discours">
+            <p>Chers amis, venons-en à la question qui nous réunit aujourd’hui : quel rôle doit jouer le sport scolaire
+                dans cette édition historique ? Ma réponse est simple et ferme : il ne doit pas être un spectateur. Il
+                doit être le <strong>moteur</strong>, le <strong>carburant</strong>, et surtout <strong>l’héritage
+                    vivant</strong> de ces Jeux.</p>
+            <p>Concrètement, voici ce que nous devons construire ensemble d’ici octobre 2026 :</p>
+            <p><strong>1. En faire la grande vitrine de détection nationale</strong><br>Compétitions scolaires massives,
+                ouvertes, inclusives. Que chaque région, chaque département, chaque école puisse qualifier des élèves
+                directement vers les sélections JOJ. Imaginez un collégien de Matam ou une lycéenne de Kolda se dire : «
+                Mon ticket pour Dakar 2026 passe par mon école ! »</p>
+            <p><strong>2. Intégrer l’esprit JOJ dans la vie quotidienne des écoles</strong><br>Ateliers sur les valeurs
+                olympiques, cours d’histoire du sport africain, défis « Or vert » (sport + environnement), rencontres
+                avec athlètes ambassadeurs… Que chaque élève – même celui qui ne montera jamais sur un podium – vive les
+                Jeux de l’intérieur.</p>
+            <p><strong>3. Bâtir l’héritage durable pour 2030, 2040 et au-delà</strong><br>Créer des centaines de clubs
+                scolaires pérennes. Former des milliers d’enseignants animateurs sportifs. Moderniser cours de récré,
+                gymnases, terrains multisports. Faire en sorte que dans 10 ans, on dise encore : « Grâce à Dakar 2026,
+                le sport est entré dans chaque classe du Sénégal. »</p>
+            <p style="font-size:1.6rem; font-weight:bold; margin-top:60px; text-shadow:2px 2px 10px rgba(0,0,0,0.5);">
+                Le sport scolaire n’est pas la rampe de lancement des JOJ…<br>
+                <span style="color:var(--jaune);">C’EST LA FLAMME QUI CONTINUE DE BRÛLER APRÈS LE 13 NOVEMBRE 2026
+                    !</span>
+            </p>
+            <p>Alors levons-nous. Bougeons-nous. Faisons du sport à l’école la plus belle célébration de Dakar 2026. Car
+                quand l’école bouge… l’Afrique gagne.</p>
+            <p><strong>Vive le sport scolaire ! Vive la jeunesse sénégalaise ! Vive Dakar 2026 !</strong></p>
+        </div>
+    </section>
+
+    <footer>
+        <h2>#Dakar2026 #SportScolaire #AfriqueEnOr</h2>
+        <p style="margin:40px 0; font-size:1.5rem;">31 octobre – 13 novembre 2026 • Sénégal • Premier rendez-vous
+            olympique africain</p>
+        <p>Une présentation pour inspirer, mobiliser et transformer • La flamme est allumée… à nous de la faire grandir
+            ! 🔥🇸🇳</p>
+    </footer>
+
+</body>
+
+</html>
